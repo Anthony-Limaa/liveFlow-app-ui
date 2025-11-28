@@ -1,0 +1,19 @@
+.welcome-container {
+    text-align: center;
+    padding: 50px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    margin: 20px;
+}
+
+.welcome-container h2 {
+    color: var(--text-color);
+    font-size: 2rem;
+}
+
+.welcome-container p {
+    color: var(--text-color-light);
+    font-size: 1.2rem;
+    max-width: 500px;
+    margin: 10px auto 0;
+}

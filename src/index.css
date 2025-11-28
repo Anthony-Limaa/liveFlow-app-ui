@@ -1,0 +1,23 @@
+:root {
+  --primary-color: #8e44ad; /* Morado principal */
+  --secondary-color: #3498db; /* Azul secundario */
+  --background-color: #0d0f1a; /* Fondo oscuro del espacio */
+  --surface-color: #1a1c2d; /* Superficies ligeramente más claras */
+  --text-color: #ecf0f1; /* Texto claro */
+  --text-color-light: #bdc3c7; /* Texto secundario */
+  --accent-color: #f39c12; /* Acento dorado/naranja */
+  --font-family: 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+* {
+  box-sizing: border-box;
+}

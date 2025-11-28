@@ -1,0 +1,29 @@
+.project-selector-container {
+  display: flex;
+  align-items: center;
+}
+
+.project-select {
+  padding: 8px 12px;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid #444;
+  background-color: #333;
+  color: #fff;
+  cursor: pointer;
+}
+
+.delete-project-btn {
+  background-color: transparent;
+  border: none;
+  color: #ff6b6b; /* Un color rojo suave para la acción de eliminar */
+  cursor: pointer;
+  font-size: 1.2rem; /* Tamaño del icono */
+  margin-left: 10px;
+  padding: 5px;
+  transition: color 0.2s ease-in-out;
+}
+
+.delete-project-btn:hover {
+  color: #e74c3c; /* Un rojo más intenso al pasar el cursor */
+}

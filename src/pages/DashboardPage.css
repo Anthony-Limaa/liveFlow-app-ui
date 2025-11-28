@@ -1,0 +1,47 @@
+.dashboard-container {
+    display: flex;
+    height: calc(100vh - 70px); /* Altura total menos el header */
+}
+
+.dashboard-sidebar {
+    width: 250px;
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.sidebar-title {
+    color: white;
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+.add-project-btn {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    font-size: 1.5rem;
+    line-height: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.add-project-btn:hover {
+    background-color: #5a0fb1;
+}
+
+.dashboard-main {
+    flex-grow: 1;
+    padding: 20px;
+    overflow-y: auto; /* Para permitir scroll si el contenido es muy largo */
+}
